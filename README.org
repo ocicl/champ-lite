@@ -1,0 +1,9 @@
+* champ-lite
+
+A lightweight implementation of CHAMP (Compressed Hash-Array Mapped Prefix-tree).
+
+|---------+-----------------------------------------------------------|
+| source  | git:https://gitlab.common-lisp.net/sburson/champ-lite.git |
+| commit  | cae4636                                                   |
+| systems | champ-lite                                                |
+|---------+-----------------------------------------------------------|
