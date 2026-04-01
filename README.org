@@ -7,3 +7,4 @@ A lightweight implementation of CHAMP (Compressed Hash-Array Mapped Prefix-tree)
 | commit  | cae4636                                                   |
 | systems | champ-lite                                                |
 |---------+-----------------------------------------------------------|
+ 
